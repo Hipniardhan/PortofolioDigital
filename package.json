@@ -1,0 +1,35 @@
+{
+  "name": "explorer-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio website dengan tema eksplorasi digital",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=3000 --open=index.html",
+    "dev": "live-server --port=3000 --watch=.",
+    "build": "echo 'Building static files...' && echo 'Build complete!'",
+    "preview": "live-server --port=8080 --open=index.html"
+  },
+  "keywords": [
+    "portfolio",
+    "website",
+    "javascript",
+    "tailwind",
+    "explorer",
+    "digital",
+    "responsive",
+    "dark-theme"
+  ],
+  "author": "Digital Explorer",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/username/explorer-portfolio"
+  },
+  "bugs": {
+    "url": "https://github.com/username/explorer-portfolio/issues"
+  },
+  "homepage": "https://username.github.io/explorer-portfolio"
+}
